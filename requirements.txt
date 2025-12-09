@@ -1,0 +1,15 @@
+# Core Dependencies
+better-profanity==0.7.0
+
+# Translation & NLP (add as needed)
+# deep-translator
+# googletrans==4.0.0rc1
+# transformers
+
+# Audio Processing (add as needed)
+# moviepy
+# SpeechRecognition
+# pydub
+
+# Utilities
+python-dotenv
